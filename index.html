@@ -1,0 +1,1587 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CoWIN</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <div class="fixed fixed-top">
+      <div class="top-bar">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <div class="ministry-text">
+                <div class="logo">
+                  <img
+                    src="https://www.cowin.gov.in/assets/images/emblem-gov.svg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <div style="font-weight: 500">Ministry of Health and</div>
+                  <div style="font-weight: 500">Family Welfare</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="d-flex justify-content-end align-items-center gap-3">
+                <div class="font-controls">
+                  <button class="font-btn" title="Increase font size">
+                    A+
+                  </button>
+                  <button class="font-btn" title="Default font size">A</button>
+                  <button class="font-btn" title="Decrease font size">
+                    A-
+                  </button>
+                </div>
+                <select class="lang-dropdown">
+                  <option>ENGLISH</option>
+                  <option>हिंदी</option>
+                  <option>MALAYALAM</option>
+                  <option>MARATHI</option>
+                  <option>PUNJABI</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Navigation -->
+      <nav class="main-navbar">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-3 col-md-4 mb-3 mb-md-0">
+              <a href="#" class="brand">
+                <div class="brand-text">
+                  <img
+                    src="https://www.cowin.gov.in/assets/images/new-logo.svg"
+                    alt=""
+                  />
+                </div>
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8">
+              <div
+                class="d-flex justify-content-end align-items-center flex-wrap gap-3"
+              >
+                <ul class="nav-menu">
+                  <li><a href="#">ABHA(Health ID)</a></li>
+                  <li><a href="#">DASHBOARD</a></li>
+                  <li><a href="#">VERIFY CERTIFICATE</a></li>
+                  <li><a href="#">FAQ</a></li>
+                  <li><a href="#">PARTNERS</a></li>
+                </ul>
+                <div class="register-btn-box">
+                  <a href="#" class="register-btn">REGISTER / SIGN IN</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <!-- support button -->
+    <a href="#" class="support-btn d-flex align-items-center gap-2">
+      <i class="bi bi-telephone-fill me-2"></i>
+      <div>
+        <span class="d-block">Support For</span>
+        <span>COVID-19</span>
+      </div>
+    </a>
+    
+
+    <!-- Hero section start -->
+    <div class="Hero-bg">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="hero-content pt-5 px-4 text-dark">
+              <h1>
+                Historic & Unparalleled Achievement !<br />
+                India’s Glorious Journey of
+              </h1>
+              <div
+                class="border-content border border-3 rounded border-danger p-2 mt-4"
+              >
+                <img
+                  src="https://www.cowin.gov.in/assets/images/verified.svg"
+                  alt=""
+                />
+                <span class="text-danger">200 Crore vaccinations</span>
+              </div>
+              <h3 class="mt-5">
+                "India is set to defeat Covid-19. Every Indian is making<br />
+                it possible."
+              </h3>
+              <p class="mt-3">- PM Narendra Modi</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="flag-img mt-4">
+              <img
+                src="https://www.cowin.gov.in/assets/images/independance.svg"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Banner 1 -->
+
+    <div class="top-banner-wrapper">
+      <div class="top-banner">
+        <div style="color: white; z-index: 1000">TOTAL VACCINATION DOSES</div>
+        <div class="top-banner-slope">
+          <button
+            class="btn-view-more"
+            onclick="document.getElementById('dashboard').scrollIntoView({behavior:'smooth'})"
+          >
+            VIEW MORE
+          </button>
+        </div>
+        <div style="z-index: 100; font-family: Arial, Helvetica, sans-serif">
+          VACCINATIONS DONE TODAY
+        </div>
+      </div>
+    </div>
+
+    <!-- Cards section -->
+
+    <section>
+      <div class="section3 py-5">
+        <div class="conatiner text-center">
+          <h1>Get Vaccinated in 3 Easy Steps</h1>
+
+          <div
+            class="d-flex flex-row justify-content-center align-items-center g-4 flex-wrap"
+          >
+            <div class="col-lg-3 col-md-4 d-flex justify-content-center mb-4">
+              <div class="card-step">
+                <span class="step-badge">Step 1</span>
+                <img
+                  src="https://www.cowin.gov.in/assets/images/Step_1.svg"
+                  class="card-img-top"
+                  alt="Calendar"
+                />
+                <div class="card-text-main">
+                  Book an Appointment on Co-WIN or Walk into any Vaccination
+                  Center
+                </div>
+                <div class="card-footer">How to Book Your <br> Appointment on Co- <br>WIN?</div>
+              </div>
+            </div>
+
+            <div class="arrow-icon d-none d-lg-block">❯</div>
+
+            <div class="col-lg-3 col-md-4 d-flex justify-content-center mb-4">
+              <div class="card-step">
+                <span class="step-badge">Step 2</span>
+                <img
+                  src="https://www.cowin.gov.in/assets/images/Step_2.svg"
+                  class="card-img-top"
+                  alt="Vaccination"
+                />
+                <div class="card-text-main">
+                  Get Your Vaccination Safely at the Time of Your Appointment
+                </div>
+                <div class="card-footer">Dos And Dont's For <br>Getting <br>Vaccinated</div>
+              </div>
+            </div>
+
+            <div class="arrow-icon d-none d-lg-block">❯</div>
+
+            <div class="col-lg-3 col-md-4 d-flex justify-content-center mb-4">
+              <div class="card-step">
+                <span class="step-badge">Step 3</span>
+                <img
+                  src="https://www.cowin.gov.in/assets/images/Step_3.svg"
+                  class="card-img-top card-img-top1"
+                  alt="Certificate"
+                />
+                <div class="card-text-main">
+                  Download Your Vaccination Certificate from Co-WIN and Wait for
+                  Dose #2
+                </div>
+                <div class="card-footer">Download Your Vaccine <br>Certificate</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- search vaccination -->
+
+    <section id="search-vaccination-center">
+      <div class="container py-5">
+        <h2 class="text-center fw-bold" style="color: var(--cowin-bg-2)">
+          Search Your Nearest Vaccination Center
+        </h2>
+        <p class="text-center mt-2 mb-1" style="color: var(--cowin-muted)">
+          Get a preview list of the nearest centers and check availability of
+          vaccination slots
+        </p>
+        <p class="text-center" style="margin-top: -5px">
+          <a href="#" style="color: var(--cowin-bg-2); font-weight: 600; text-decoration: none;"
+            >Login to book your slot</a
+          >
+        </p>
+        <ul
+          class="nav justify-content-center border-bottom pb-2 mt-4 tabs-thin"
+          role="tablist"
+        >
+          <li class="nav-item" role="presentation">
+            <a
+              class="nav-link active"
+              data-bs-toggle="tab"
+              href="#tab-district"
+              role="tab"
+              >By District</a
+            >
+          </li>
+          <li class="nav-item" role="presentation">
+            <a class="nav-link" data-bs-toggle="tab" href="#tab-pin" role="tab"
+              >By PIN</a
+            >
+          </li>
+          <li class="nav-item" role="presentation">
+            <a class="nav-link" data-bs-toggle="tab" href="#tab-map" role="tab"
+              >On the Map</a
+            >
+          </li>
+        </ul>
+        <div class="tab-content mt-4">
+          <div
+            class="tab-pane fade show active"
+            id="tab-district"
+            role="tabpanel"
+          >
+            <div class="row justify-content-center g-3">
+              <div class="col-md-3">
+                <select class="form-select rounded-pill py-2">
+                  <option>Select Your State</option>
+                </select>
+              </div>
+              <div class="col-md-3">
+                <select class="form-select rounded-pill py-2">
+                  <option>Select District</option>
+                </select>
+              </div>
+              <div class="col-md-2 d-grid">
+                <button class="btn rounded-pill btn-primary-teal text-white" style="background-color:  var(--cowin-bg-2);">
+                  Search
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="tab-pin" role="tabpanel">
+            <div class="row justify-content-center g-3">
+              <div class="col-md-4">
+                <input
+                  type="text"
+                  class="form-control rounded-pill py-2"
+                  placeholder="Enter PIN Code"
+                />
+              </div>
+              <div class="col-md-2 d-grid">
+                <button class="btn rounded-pill py-2 btn-primary-teal text-white" style="background-color:  var(--cowin-bg-2);">
+                  Search
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="tab-map" role="tabpanel">
+              <div class="d-flex justify-content-center">
+            <input
+              type="text"
+              class="form-control w-50 rounded-pill"
+              placeholder="Search Nearest Location"
+            />
+          </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container py-5">
+        <div class="row align-items-center g-4">
+          <div class="col-md-6">
+            <h3 class="fw-bold mb-3" style="color: var(--cowin-bg-2)">
+              Free COVID Precaution Dose
+            </h3>
+            <p
+              class="mb-4"
+              style="color: var(--cowin-muted); font-size: 1.05rem"
+            >
+              Now Precaution dose for 18–59 age group free at Government <br />
+              Vaccination Center.
+            </p>
+            <button class="btn px-4 py-2 rounded-pill btn-primary-teal text-white" style="background-color:  var(--cowin-bg-2);">
+              Book Your Slot
+            </button>
+          </div>
+          <div class="col-md-6 text-center">
+            <img
+              src="https://www.cowin.gov.in/assets/images/free_covid_precaution_dose.svg"
+              class="img-fluid"
+              style="max-width: 85%"
+              alt="Precaution Dose"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--side effect section  -->
+
+    <section>
+      <div class="side-effect-section">
+        <div class="conatiner p-5">
+           <div class="row mx-5">
+             <div class="col-md-6">
+              <div class="container">
+                <img src="https://www.cowin.gov.in/assets/images/reports-aefi.svg" style="width: 70%;" alt="">
+              </div>
+            </div>
+            <div class="col-md-6">
+                <div class="container">
+                  <h1 class="fw-bold mt-5" style="color: var(--cowin-bg-2);">Report Side Effect</h1>
+                  <p class="mt-3">If you have experienced any side effect after COVID-19 vaccination, it can be reported on Co-WIN using your registered mobile number.</p>
+                  <button class="btn px-4 py-2 rounded-pill btn-primary-teal text-white" style="background-color:  var(--cowin-bg-2);">
+                    Report Now
+                  </button>
+                </div>
+            </div>
+           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- children Vaccination section -->
+    <section class="children-vaccination">
+         <div class="container">
+      <div class="row">
+        <div class="col-12 col-md-7 text-left my-5 order-2 order-md-1">
+          <h3 class="text-teal fw-bold mb-4" style="color:  var(--cowin-bg-2);font-size: 26px;">Children Vaccination</h3>
+          <ul>
+            <li>
+              <p>
+                Covovax vaccine is now available for Children of the age group
+                12+ yrs in Private Vaccination Center. The time span between
+                first and second dose of Covovax is 21 days. Children can be
+                administered with the second dose of Covovax within a month.
+              </p>
+            </li>
+
+            <li>
+              <p>
+                Children of the age group 12-14 yrs are now eligible for the
+                Corbevax vaccine in Government Vaccination Center and in Private
+                Vaccination Center 12+ yrs. The period between a first and
+                second dose of Corbevax is 28 days.
+              </p>
+            </li>
+
+            <li>
+              <p>
+                Covaxin is available for Children of the age group of 15+ yrs in
+                both Government and Private Vaccination Center. Children must be
+                completed 4 to 6 weeks after administration of the first dose of
+                Covaxin to take the second dose of Covaxin. Both online and
+                walk-in are available.
+              </p>
+            </li>
+          </ul>
+          <button class="btn btn-teal rounded-pill px-5 text-white" style="background-color:  var(--cowin-bg-2);">Book your slot</button>
+        </div>
+        <div
+          class="col-12 col-md-5 d-flex justify-content-center align-items-center order-1 order-md-2"
+        >
+          <img
+            src="https://www.cowin.gov.in/assets/images/Children_Vaccination.svg"
+            alt=""
+            class="img-fluid h-75 h-md-50"
+          />
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <!-- Vaccination date correction section -->
+    <section class="vaccination-date-correction">
+        <div class="container">
+          <div class="row p-5">
+            <div class="col-6">
+              <img src="https://www.cowin.gov.in/assets/images/Date_Correction.svg" style="width: 450px;" alt="">
+            </div>
+            <div class="col-6">
+              <div class="container">
+                <h2 class="mt-5" style="font-weight: bold; font-size: 36px; color:  var(--cowin-bg-2)">Vaccination Date Correction</h2>
+              <p>If the date printed on your vaccination certificate differs from the actual date of vaccine administration, you may raise a request for correction of the same by submitting a valid proof of correct vaccination date.</p>
+              <button class="btn btn-teal rounded-pill px-5 text-white fs-5" style="background-color:  var(--cowin-bg-2);">Update Date</button>
+              </div>
+               </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- Precaution Dose section -->
+    <section class="precaution-dose-section">
+      <div class="container">
+          <div class="row">
+        <div class="col-12 col-md-7 text-left my-5 order-2 order-md-1">
+          <h3 class="text-teal fw-bold mb-4" style="color:  var(--cowin-bg-2);font-size: 26px;">Precaution Dose</h3>
+          <ul>
+            <li>
+              <p>
+                All fully vaccinated adult citizens (18+ and have taken 2 doses) are eligible for precaution dose from 10/04/2022. Eligible citizens can avail precaution dose at any Government or Private Vaccination Center. Citizens should carry their Final Certificate of vaccination (with details of both earlier doses). Citizens should use the same mobile number and ID card used for earlier doses.
+              </p>
+            </li>
+
+            <li>
+              <p>
+                HCWs, FLWs and Citizens aged 60 year or more, shall continue to receive precaution dose vaccination at any CVC, including free of charge vaccination at Government Vaccination Center.
+              </p>
+            </li>
+
+            <li>
+              <p>
+                For international travel, precaution dose can be administered to such beneficiary less than 9 months to at a minimum interval of 3 months (90 days) from the date of administration of the second dose as recorded on Co-WlN as per requirement of the destination country. All Vaccination Center in the State where precaution dose is being administered are eligible to administer precaution dose.
+              </p>
+            </li>
+          </ul>
+          <button class="btn btn-teal rounded-pill px-5 text-white" style="background-color:  var(--cowin-bg-2);">Book your slot</button>
+        </div>
+        <div
+          class="col-12 col-md-5 d-flex justify-content-center align-items-center order-1 order-md-2"
+        >
+          <img
+            src="https://www.cowin.gov.in/assets/images/Precaution_dose.svg"
+            alt="precaution dose"
+            class="img-fluid h-75 h-md-50"
+          />
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- Vaccination status Banner-->
+     <section class="Vaccination-status-section">
+          <div class="container">
+              <div class="row p-5">
+            <div class="col-6">
+              <img src="https://www.cowin.gov.in/assets/images/share_illustration.svg" style="width: 380px;" alt="">
+            </div>
+            <div class="col-6">
+              <div class="container">
+                <h2 class="mt-5" style="font-weight: bold; font-size: 36px; color:  var(--cowin-bg-2)">
+                Share Your Vaccination Status</h2>
+              <p>Be a Fighter! If you are fully or partially vaccinated, you can now share your vaccination status in your social circle. Let's encourage our friends and followers in joining India's battle against COVID-19.</p>
+              <button class="btn btn-teal rounded-pill px-5 text-white fs-5" style="background-color:  var(--cowin-bg-2);">Share Your Status</button>
+              </div>
+               </div>
+            </div>
+          </div>
+     </section>
+
+     <!-- ABHA Section -->
+
+      <section>
+        <div class="container-fluid justify-content-center text-center my-5">
+      <h2 class="fs-1 fw-bold mb-4" style="color: var(--cowin-bg-2);">ABHA (Health ID) and its Benefits</h2>
+      <p class="fs-5" style="font-family: Arial, Helvetica, sans-serif;">
+        ABHA (earlier known as Health ID) is an acronym for Ayushman Bharat
+        Health Account. Using ABHA (Health ID) is the first step towards
+        creating safer and efficient digital health records for you and your
+        family. It enables your interaction with participating healthcare
+        providers, and allows you to receive your digital lab reports,
+        prescriptions and diagnosis seamlessly from verified healthcare
+        professionals and health service providers.
+      </p>
+      
+      <div>
+        <div class="row px-5 my-4">
+          <div class="col-12 col-md-6 ps-5">
+            <a href="https://youtu.be/5ZvLR1DcNBo" target="_blank"
+              ><div class="preview-card">
+                <img
+                  src="https://www.cowin.gov.in/assets/images/abha-preview.jpg"
+                  class="card-img-top"
+                  alt="ABHA Preview"
+                  width="100%"
+                /></div
+            ></a>
+          </div>
+          <div class="col-12 col-md-6 ps-5">
+            <a href="https://youtu.be/GV3cR7AwTL0" target="_blank">
+              <div class="preview-card">
+                <img
+                  src="https://www.cowin.gov.in/assets/images/abha-previewimg.jpg"
+                  alt="Benefit of ABHA"
+                  width="100%"
+                /></div
+            ></a>
+          </div>
+        </div>
+        <button class="btn btn-teal rounded-pill px-5 py-3 my-4 text-white fs-5" style="background-color:  var(--cowin-bg-2);" >
+          Click here to know more
+        </button>
+      </div>
+    </div>
+      </section>
+
+      <!-- Raise An issue Section -->
+       <section>  
+        <div class="raise-issue-section text-white  ">
+          <div class="carousel-section">
+      <div class="container pt-3">
+        <div class="section-title fw-bold fs-1">Raise An Issue</div>
+        <div class="section-desc text-center">
+          Raise an issue or get solutions to your Co-WIN account and vaccination
+          certificate related issues instantly.
+        </div>
+        <!-- Arrow buttons above carousel -->
+        <div class="carousel-controls-top">
+          <a
+            class="carousel-control-prev"
+            href="#raiseIssueCarousel"
+            role="button"
+            data-slide="prev"
+          >
+            <span
+              class="carousel-control-prev-icon"
+              style="height: 32px; width: 32px"
+            ></span>
+            <span class="sr-only"></span>
+          </a>
+          <a
+            class="carousel-control-next"
+            href="#raiseIssueCarousel"
+            role="button"
+            data-slide="next"
+          >
+            <span
+              class="carousel-control-next-icon"
+              style="height: 32px; width: 32px"
+            ></span>
+            <span class="sr-only"></span>
+          </a>
+        </div>
+        <!-- Carousel with 4 cards per slide -->
+        <div
+          id="raiseIssueCarousel"
+          class="carousel slide"
+          data-ride="carousel"
+          data-interval="false"
+        >
+          <div class="carousel-inner">
+            <!-- first-slide -->
+            <div class="carousel-item active">
+              <div class="row">
+                <!-- vaccination date correction -->
+                <div class="col-md-3 col-6">
+                  <div class="raiseanissueCard">
+                    <a href="#">Vaccination Date Correction</a>
+                    <p>
+                      If your vaccination certificate is showing an incorrect
+                      date, you can raise an issue using “Vaccination Date
+                      Correction”.
+                    </p>
+                  </div>
+                </div>
+                <!-- certificate Corrections -->
+                <div class="col-md-3 col-6">
+                  <div class="raiseanissueCard">
+                    <a href="#">Certificate Corrections</a>
+                    <p>
+                      If your vaccination certificate is showing incorrect name,
+                      gender, birth year or ID details, you can raise an issue
+                      using “Certificate Correction”. Using this you can correct
+                      any two fields at a time on the vaccination certificate.
+                    </p>
+                  </div>
+                </div>
+                <!-- merge certificates -->
+                <div class="col-md-3 col-6">
+                  <div class="raiseanissueCard">
+                    <a href="#">Merge Certificates</a>
+                    <p>
+                      In case you have multiple certificates of Dose 1 generated
+                      from different accounts, you can merge them into the final
+                      vaccination certificate.
+                    </p>
+                  </div>
+                </div>
+                <!-- add passport -->
+                <div class="col-md-3 col-6">
+                  <div class="raiseanissueCard">
+                    <a href="#">Add Passport</a>
+                    <p>
+                      You can link your passport to your vaccination
+                      certificate. By adding a passport to your vaccination
+                      certificate you can submit a request and get an
+                      international travel certificate.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- second-slide -->
+            <div class="carousel-item">
+              <div class="row">
+                <!-- certificate Corrections -->
+                <div class="col-md-3 col-6">
+                  <div class="raiseanissueCard">
+                    <a href="#">Certificate Corrections</a>
+                    <p>
+                      If your vaccination certificate is showing incorrect name,
+                      gender, birth year or ID details, you can raise an issue
+                      using “Certificate Correction”. Using this you can correct
+                      any two fields at a time on the vaccination certificate.
+                    </p>
+                  </div>
+                </div>
+                <!-- merge certificates -->
+                <div class="col-md-3 col-6">
+                  <div class="raiseanissueCard">
+                    <a href="#">Merge Certificates</a>
+                    <p>
+                      In case you have multiple certificates of Dose 1 generated
+                      from different accounts, you can merge them into the final
+                      vaccination certificate.
+                    </p>
+                  </div>
+                </div>
+                <!-- add passport -->
+                <div class="col-md-3 col-6">
+                  <div class="raiseanissueCard">
+                    <a href="#">Add Passport</a>
+                    <p>
+                      You can link your passport to your vaccination
+                      certificate. By adding a passport to your vaccination
+                      certificate you can submit a request and get an
+                      international travel certificate.
+                    </p>
+                  </div>
+                </div>
+                <!-- report unknown member -->
+                <div class="col-md-3 col-6">
+                  <div class="raiseanissueCard">
+                    <a href="#">Report Unknown Member</a>
+                    <p>
+                      If there are any unknown members associated with your
+                      account, you can remove them from your account by
+                      reporting unknown members.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- third-slide -->
+            <div class="carousel-item">
+              <div class="row">
+                <!-- merge certificates -->
+                <div class="col-md-3 col-6">
+                  <div class="raiseanissueCard">
+                    <a href="#">Merge Certificates</a>
+                    <p>
+                      In case you have multiple certificates of Dose 1 generated
+                      from different accounts, you can merge them into the final
+                      vaccination certificate.
+                    </p>
+                  </div>
+                </div>
+                <!-- add passport -->
+                <div class="col-md-3 col-6">
+                  <div class="raiseanissueCard">
+                    <a href="#">Add Passport</a>
+                    <p>
+                      You can link your passport to your vaccination
+                      certificate. By adding a passport to your vaccination
+                      certificate you can submit a request and get an
+                      international travel certificate.
+                    </p>
+                  </div>
+                </div>
+                <!-- report unknown member -->
+                <div class="col-md-3 col-6">
+                  <div class="raiseanissueCard">
+                    <a href="#">Report Unknown Member</a>
+                    <p>
+                      If there are any unknown members associated with your
+                      account, you can remove them from your account by
+                      reporting unknown members.
+                    </p>
+                  </div>
+                </div>
+                <!-- transfer member to new number -->
+                <div class="col-md-3 col-6">
+                  <div class="raiseanissueCard">
+                    <a href="#">Transfer Member To New Number</a>
+                    <p>
+                      You can transfer members associated with your existing
+                      account to the new mobile number.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+        </div>
+       </section>
+
+       <!-- Frequently Asked Questions -->
+
+       <section>
+        <div class="justify-content-center text-center faq-section">
+      <div class="vaccine-info-section container-fluid py-4">
+        <div class="py-2 text-teal">
+          <h4 class="faq-title py-3 fs-1">Frequently Asked Questions</h4>
+        </div>
+        <div class="row g-4 align-items-start faq-content">
+          <!-- LEFT SIDE -->
+          <div class="col-12 col-md-3 text-center">
+            <button class="btn btn-outline-primary rounded-pill px-5 py-2 mb-5">
+              <img
+                src="./images/download-16.svg "
+                alt=""
+                class="download-icon"
+              />
+              Download
+            </button>
+            <img
+              src="https://www.cowin.gov.in/assets/images/faq_Section.svg"
+              alt="Vaccine info"
+              class="img-fluid object-fit-contain faq-image"
+            />
+          </div>
+
+          <!-- RIGHT SIDE TAB + ACCORDION SECTION -->
+          <div class="col-12 col-md-9">
+            <!-- Tabs -->
+            <div class="tab-wrapper w-100 mb-0">
+              <button class="scroll-btn left">&lt;</button>
+              <div class="tab-container w-100">
+                <ul class="nav nav-tabs" id="myTabs" role="tablist">
+                  <li class="nav-item">
+                    <a
+                      class="nav-link active"
+                      data-bs-toggle="tab"
+                      href="#tab1"
+                      role="tab"
+                      >All</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a
+                      class="nav-link"
+                      data-bs-toggle="tab"
+                      href="#Registration"
+                      role="tab"
+                      >Registration</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a
+                      class="nav-link"
+                      data-bs-toggle="tab"
+                      href="#VaccinationSchedules"
+                      role="tab"
+                      >Vaccination Schedules</a
+                    >
+                  </li>
+
+                  <li class="nav-item">
+                    <a
+                      class="nav-link"
+                      data-bs-toggle="tab"
+                      href="#SchedulingAppointmentGeneral"
+                      role="tab"
+                      >Scheduling Appointment - General</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a
+                      class="nav-link"
+                      data-bs-toggle="tab"
+                      href="#Vaccination"
+                      role="tab"
+                      >Vaccination</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a
+                      class="nav-link"
+                      data-bs-toggle="tab"
+                      href="#VaccinationTakenOutsideCountry"
+                      role="tab"
+                      >Vaccination Taken Outside Country</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a
+                      class="nav-link"
+                      data-bs-toggle="tab"
+                      href="#VaccineCertificate"
+                      role="tab"
+                      >Vaccine Certificate</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a
+                      class="nav-link"
+                      data-bs-toggle="tab"
+                      href="#ReportingSideEffects"
+                      role="tab"
+                      >Reporting Side Effects</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a
+                      class="nav-link"
+                      data-bs-toggle="tab"
+                      href="#RaisingIssues"
+                      role="tab"
+                      >Raising Issues</a
+                    >
+                  </li>
+                </ul>
+                <div class="tab-underline faq-underline"></div>
+              </div>
+              <button class="scroll-btn right">&gt;</button>
+            </div>
+
+            <!-- Scrollable accordion area -->
+            <div class="tab-content-wrapper mt-0">
+              <div class="tab-content">
+                <!-- Each tab content container, they'll be filled by JS -->
+                <div class="tab-pane fade show active" id="tab1"></div>
+                <div class="tab-pane fade" id="Registration"></div>
+                <div class="tab-pane fade" id="VaccinationSchedules"></div>
+                <div
+                  class="tab-pane fade"
+                  id="SchedulingAppointmentGeneral"
+                ></div>
+                <div class="tab-pane fade" id="Vaccination"></div>
+                <div
+                  class="tab-pane fade"
+                  id="VaccinationTakenOutsideCountry"
+                ></div>
+                <div class="tab-pane fade" id="VaccineCertificate"></div>
+                <div class="tab-pane fade" id="ReportingSideEffects"></div>
+                <div class="tab-pane fade" id="RaisingIssues"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+       </section>
+
+       <!-- Whats new Section -->
+        <section>
+          <div class="new-section">
+          <div class="container">
+      <div class="row align-items-start">
+        <div class="col-12 text-center mb-4">
+          <h2 class="new-title">What's New On Co-WIN ?</h2>
+        </div>
+        <div class="col-12 col-md-9 order-2 order-md-1 height_container">
+          <div class="row ps-4">
+            <!-- LEFT COLUMN -->
+            <div class="col-12 col-md-6">
+              <div class="accordion" id="accordionLeft">
+                <!-- 1 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item1"
+                    >
+                      <div class="numbering">
+                        <img src="https://www.cowin.gov.in/assets/images/numbering_new.svg" /><span
+                          class="list_no"
+                          >01</span
+                        >
+                      </div>
+                      New feature to report side effects after COVID-19
+                      vaccination.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item1"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionLeft"
+                  >
+                    <div class="accordion-body">
+                      This new feature allows you to report any side effects
+                      after Covid-19 vaccination.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item2"
+                    >
+                      <div class="numbering">
+                        <img src="./images/numbering.svg" /><span
+                          class="list_no"
+                          >02</span
+                        >
+                      </div>
+                      Early precaution dose for international travelers.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item2"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionLeft"
+                  >
+                    <div class="accordion-body">
+                      The precaution dose can be administered at a minimum
+                      interval of 3 months (90 days) from the second dose for
+                      those traveling internationally.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item3"
+                    >
+                      <div class="numbering">
+                        <img src="./images/numbering.svg" /><span
+                          class="list_no"
+                          >03</span
+                        >
+                      </div>
+                      Covovax vaccine for children.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item3"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionLeft"
+                  >
+                    <div class="accordion-body">
+                      Children aged 12+ can register using AADHAAR, PAN, or
+                      school ID and get vaccinated at private centers.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item4"
+                    >
+                      <div class="numbering">
+                        <img src="./images/numbering.svg" /><span
+                          class="list_no"
+                          >04</span
+                        >
+                      </div>
+                      Precaution dose available for 18+ at all centers.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item4"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionLeft"
+                  >
+                    <div class="accordion-body">
+                      Beneficiaries aged 18+ who completed 6 months after their
+                      second dose are eligible for the precaution dose.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 5 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item5"
+                    >
+                      <div class="numbering">
+                        <img src="./images/numbering.svg" /><span
+                          class="list_no"
+                          >05</span
+                        >
+                      </div>
+                      Vaccination Date Correction feature.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item5"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionLeft"
+                  >
+                    <div class="accordion-body">
+                      Beneficiaries can now correct incorrect vaccination dates
+                      shown on their certificates.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 6 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item6"
+                    >
+                      <div class="numbering">
+                        <img src="./images/numbering.svg" /><span
+                          class="list_no"
+                          >06</span
+                        >
+                      </div>
+                      Introducing new vaccine Corbevax for children.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item6"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionLeft"
+                  >
+                    <div class="accordion-body">
+                      Children aged 12–14 yrs can get vaccinated at government
+                      centers; 12+ yrs at private centers.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 7 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item7"
+                    >
+                      <div class="numbering">
+                        <img src="./images/numbering.svg" /><span
+                          class="list_no"
+                          >07</span
+                        >
+                      </div>
+                      Book an appointment for ZyCoV-D vaccine.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item7"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionLeft"
+                  >
+                    <div class="accordion-body">
+                      ZyCoV-D vaccine is now available for the 18+ age group.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- RIGHT COLUMN -->
+            <div class="col-12 col-md-6">
+              <div class="accordion" id="accordionRight">
+                <!-- 8 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item8"
+                    >
+                      <div class="numbering">
+                        <img src="./images/numbering.svg" /><span
+                          class="list_no"
+                          >08</span
+                        >
+                      </div>
+                      HCW/FLW and 60+ citizens can avail Precaution Dose.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item8"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionRight"
+                  >
+                    <div class="accordion-body">
+                      Precaution dose is available for healthcare/frontline
+                      workers and senior citizens 6 months after dose 2.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 9 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item9"
+                    >
+                      <div class="numbering">
+                        <img src="./images/numbering.svg" /><span
+                          class="list_no"
+                          >09</span
+                        >
+                      </div>
+                      Vaccine available for 15–18 age group.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item9"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionRight"
+                  >
+                    <div class="accordion-body">
+                      Children aged 15–18 can register using AADHAAR or school
+                      ID. Only COVAXIN is approved for this group.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 10 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item10"
+                    >
+                      <div class="numbering">
+                        <img src="./images/numbering.svg" /><span
+                          class="list_no"
+                          >10</span
+                        >
+                      </div>
+                      Share your vaccination status on social media.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item10"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionRight"
+                  >
+                    <div class="accordion-body">
+                      You can now share your vaccination status with friends if
+                      you are partially or fully vaccinated.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 11 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item11"
+                    >
+                      <div class="numbering">
+                        <img src="./images/numbering.svg" /><span
+                          class="list_no"
+                          >11</span
+                        >
+                      </div>
+                      Download your vaccination certificate for International
+                      Travel.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item11"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionRight"
+                  >
+                    <div class="accordion-body">
+                      Fully vaccinated citizens can update passport details to
+                      download International Travel Certificates.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 12 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item12"
+                    >
+                      <div class="numbering">
+                        <img src="./images/numbering.svg" /><span
+                          class="list_no"
+                          >12</span
+                        >
+                      </div>
+                      Link your passport to Co-WIN certificate.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item12"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionRight"
+                  >
+                    <div class="accordion-body">
+                      Users can link their passport to the vaccination
+                      certificate by raising an issue on Co-WIN.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 13 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item13"
+                    >
+                      <div class="numbering">
+                        <img src="./images/numbering.svg" /><span
+                          class="list_no"
+                          >13</span
+                        >
+                      </div>
+                      Introducing “Raise an Issue” for all certificate and
+                      account issues.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item13"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionRight"
+                  >
+                    <div class="accordion-body">
+                      You can now raise issues related to vaccination
+                      certificates and accounts directly from your Co-WIN
+                      account.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 14 -->
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#item14"
+                    >
+                      <div class="numbering">
+                        <img src="./images/numbering.svg" /><span
+                          class="list_no"
+                          >14</span
+                        >
+                      </div>
+                      Check your eligibility for Dose 2 on Co-WIN.
+                      <span
+                        class="accordion-arrow bi bi-caret-down-fill"
+                      ></span>
+                    </button>
+                  </h2>
+                  <div
+                    id="item14"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionRight"
+                  >
+                    <div class="accordion-body">
+                      Log in to Co-WIN to view the number of days left for your
+                      second dose, displayed next to your name.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="col-12 col-md-3 order-1 order-md-2 text-center mb-4 mb-md-0"
+        >
+          <img
+            src="https://www.cowin.gov.in/assets/images/what's_new_on_cowin.svg"
+            alt="What's New"
+            class="img-fluid new-image"
+          />
+        </div>
+      </div>
+    </div>
+          </div>
+        </section>
+
+        <!-- MAP -->
+
+        <section>
+           <div class="map-section">
+      <div>
+        <h4 class="text-teal map-title">
+          India is running the world’s largest vaccination drive
+        </h4>
+      </div>
+      <div class="row">
+        <!-- record-section -->
+        <div class="col-12 col-md-4 record-section order-0 mb-4 mb-md-0">
+          <div class="d-flex flex-column">
+            <span class="record-text text-teal">Vaccines Delivered</span>
+            <div class="records"><span>+ 0</span></div>
+          </div>
+          <div class="d-flex flex-column">
+            <span class="record-text text-teal">Citizens Fully Vaccinated</span>
+            <div class="records">
+              <span><strong>95.2 Crore</strong></span>
+            </div>
+          </div>
+          <div class="d-flex flex-column">
+            <span class="record-text text-teal">% of Fully Vaccinated</span>
+            <div class="records">
+              <span><strong>92.66%</strong></span>
+            </div>
+          </div>
+        </div>
+        <!-- map-image -->
+        <div class="col-12 col-md-4 map-content order-3 order-md-0">
+          <img src="./images/map-image.png" alt="map" class="map-img" />
+        </div>
+        <!-- vaccination-dashboard -->
+        <div class="col-12 col-md-4 dashboard-section">
+          <div>
+            <button
+              class="btn btn-outline-primary rounded-pill px-5 py-2 order-2 order-md-0"
+            >
+              View Vaccination Dashboard
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+        </section>
+
+<!-- Our partners -->
+ <section>
+  <div class="partners-section">
+      <div class="text-center mb-5">
+        <span class="fs-2 fw-bold text-teal" style="color: var(--cowin-bg-2);">Our Partners</span>
+      </div>
+      <div class="row">
+        <!-- Left Side Image -->
+        <div class="col-lg-4 text-center mb-4 mb-lg-0 align-items-center">
+          <img
+            src="https://www.cowin.gov.in/assets/images/partners_page.svg"
+            alt="partners-img"
+            class="partners-image img-fluid"
+          />
+        </div>
+        <!-- Right Side Partner Logos -->
+        <div class="col-lg-8">
+          <div class="row g-3 justify-content-center me-4">
+            <div class="col-6 col-lg-3">
+              <div class="partner-div shadow rounded-3 text-center">
+                <img
+                  src="https://www.cowin.gov.in/assets/images/digilocker_new_Logo.svg"
+                  alt="Digilocker"
+                  class="partner"
+                />
+              </div>
+            </div>
+            <div class="col-6 col-lg-3">
+              <div class="partner-div shadow rounded-3 text-center">
+                <img
+                  src="https://www.cowin.gov.in/assets/images/umang_new_logo.svg"
+                  alt="Umang"
+                  class="partner"
+                />
+              </div>
+            </div>
+            <div class="col-6 col-lg-3">
+              <div class="partner-div shadow rounded-3 text-center">
+                <img
+                  src="https://www.cowin.gov.in/assets/images/arogya_setu_logo1.svg"
+                  alt="Arogya Setu"
+                  class="partner"
+                />
+              </div>
+            </div>
+            <div class="col-6 col-lg-3">
+              <div class="partner-div shadow rounded-3 text-center">
+                <img
+                  src="	https://www.cowin.gov.in/assets/images/my_gov_new_logo.svg"
+                  alt="My Gov"
+                  class="partner"
+                />
+              </div>
+            </div>
+            <div>
+              <div
+                class="text-center mt-4 d-flex flex-wrap justify-content-center gap-3"
+              >
+                <button class="btn btn-teal px-5 py-2 text-white rounded-5" style="background-color: var(--cowin-bg-2);">
+                  View More
+                </button>
+                <button class="btn btn-outline-primary rounded-5 px-4 py-2">
+                  Register As Partner
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+ </section>
+
+ <!-- Footer -->
+  <section>
+     <div class="row footer-container container">
+      <div class="item col-4 items col-lg-2">
+        <h6>Vaccination Services</h6>
+        <ul>
+          <li><a href="#">Register Members</a></li>
+          <li><a href="#">Search Vaccination Centers</a></li>
+          <li><a href="#">Book Vaccination Slots</a></li>
+          <li><a href="#">Manage Appointment</a></li>
+          <li><a href="#">Download Certificate</a></li>
+        </ul>
+      </div>
+      <div class="col-4 col-lg-2 item items">
+        <h6>Platforms</h6>
+        <ul>
+          <li><a href="#">Co-WIN International</a></li>
+          <li><a href="#">Vaccinator</a></li>
+          <li><a href="#">Department Login</a></li>
+          <li><a href="#">Verify Certificates</a></li>
+          <li><a href="#">Vaccination Statistics</a></li>
+        </ul>
+      </div>
+
+      <div class="col-4 col-lg-2 item items">
+        <h6>Resources</h6>
+        <ul>
+          <li><a href="#">How To Get Vaccinated</a></li>
+          <li><a href="#">Dos and Don'ts</a></li>
+          <li><a href="#">Overview</a></li>
+          <li><a href="#">API Guidelines</a></li>
+          <li><a href="#">Open API's</a></li>
+          <li><a href="#">Grievance Guidelines</a></li>
+        </ul>
+      </div>
+      <div class="col-12 item col-lg-6">
+        <div class="row item">
+          <div class="col-6 item h-50 items">
+            <h6>Support</h6>
+            <ul>
+              <li><a href="#">Frequently Asked Questions</a></li>
+              <li><a href="#">Certificate Corrections</a></li>
+            </ul>
+          </div>
+          <div class="col-6 item h-50 items">
+            <h6>Contact Us</h6>
+            <ul>
+              <li>
+                <a href="#">Helpline: +91-11-23978046 (Toll Free - 1075)</a>
+              </li>
+              <li><a href="#">Technical Helpline: 0120-4783222</a></li>
+            </ul>
+          </div>
+          <div class="h-50 item col-12 items contact-helpline">
+            <div class="helpline-item">
+              <span>Child</span>
+              <a>1098</a>
+            </div>
+            <div class="helpline-item">
+              <span>Mental Health</span>
+              <a>08046110007</a>
+            </div>
+            <div class="helpline-item">
+              <span>Senior Citizens</span>
+              <a>14567</a>
+            </div>
+            <div class="helpline-item">
+              <span>NCW</span>
+              <a>7827170170</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+    <!-- Java Script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js" defer></script>
+  </body>
+</html>
